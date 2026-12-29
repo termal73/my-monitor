@@ -8,6 +8,8 @@
   <img src="https://img.shields.io/badge/license-GPL--3.0-green" alt="GPL-3.0">
 </p>
 
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
 <p align="center"><img src="docs/imagen.png" alt="Sección Imagen de My Monitor, con la carta de negros, gamma y blancos" width="820"></p>
 
 - **Todo en una ventana:** brillo, contraste, gamma, color, modos de juego, sombras, overdrive, punto de mira, marco brillante, volumen e idioma.
